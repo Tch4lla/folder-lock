@@ -26,6 +26,9 @@ It changes only your own Windows account. To remove the menu entry, run `uninsta
 ## Lock a folder
 
 1. Right-click the folder and choose **Show more options > Lock folder** (on Windows 10, **Lock folder** is in the first menu).
+
+   <img src="screenshots/right-click-menu.png" width="300" alt="The right-click menu of a folder, with Lock folder highlighted">
+
 2. Use a password you have used before, or create a new one.
 3. The first time, save your personal recovery key. It is shown only once. The key below is a sample.
 
