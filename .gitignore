@@ -1,0 +1,8 @@
+# Private: password fingerprints
+settings.txt*
+
+# Built by install.ps1
+FolderLock.exe
+
+*.flock
+*recovery key*.txt
