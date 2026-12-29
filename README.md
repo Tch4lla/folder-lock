@@ -76,3 +76,7 @@ Start-Process .\FolderLock.exe --selftest -Wait -PassThru | Select-Object ExitCo
 ```
 
 An exit code of 0 means every test passed. The tests use temporary folders only, and cover wrong passwords, tampering, damaged files, cancelling, and force-closing the program partway through.
+
+## License
+
+[MIT](LICENSE)
